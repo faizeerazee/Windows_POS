@@ -1,0 +1,8 @@
+D:\SoftwareDevelopment\POS\POS\obj\Debug\net5.0-windows\POS.DashboardForm.resources
+D:\SoftwareDevelopment\POS\POS\obj\Debug\net5.0-windows\POS.Form1.resources
+D:\SoftwareDevelopment\POS\POS\obj\Debug\net5.0-windows\POS.SalesReportForm.resources
+D:\SoftwareDevelopment\POS\POS\obj\Debug\net5.0-windows\POS.csproj.GenerateResource.cache
+D:\SoftwareDevelopment\POS\POS\obj\Debug\net5.0-windows\POS.GeneratedMSBuildEditorConfig.editorconfig
+D:\SoftwareDevelopment\POS\POS\obj\Debug\net5.0-windows\POS.AssemblyInfoInputs.cache
+D:\SoftwareDevelopment\POS\POS\obj\Debug\net5.0-windows\POS.AssemblyInfo.cs
+D:\SoftwareDevelopment\POS\POS\obj\Debug\net5.0-windows\POS.csproj.CoreCompileInputs.cache
